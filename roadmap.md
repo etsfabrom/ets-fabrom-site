@@ -1,0 +1,17 @@
+# Transformation FABROM ACADÉMIE
+- [ ] Assombrir le bas de page et vérifier sa lisibilité sur ordinateur et mobile.
+- [ ] Vérifier les autorisations après suppression des caches et la possibilité d’inscription directe à un cours.
+- [x] Vérifier le blocage sur LWS : Authorization et PATCH absents des autorisations renvoyées ; instructions de test temporaire sans LWSCache fournies.
+- [ ] Vérifier les réponses après le test LWSCache, puis corriger les autorisations de l’hébergement si nécessaire ; attend la modification des réglages LWS par le propriétaire.
+- [x] Séparer le contexte de session du composant de connexion pour éviter l’écran blanc « AcademyAuth is required » sur toutes les pages utilisatrices.
+- [x] Diagnostiquer l’échec de connexion après authentification et préciser le message d’erreur ; accès au profil bloqué car Authorization est absent des en-têtes CORS autorisés.
+- [ ] Autoriser les origines SPA dans les paramètres Oredy Class sur oredytech.com, puis vérifier une connexion réelle ; attend la modification des paramètres WordPress par le propriétaire.
+- [ ] Remplacer toutes les pages actives de l’ancien site par la nouvelle plateforme WordPress.
+- [ ] Nouvelle identité, accueil et navigation publique.
+- [ ] Catalogue, détails, pages institutionnelles et formulaires.
+- [ ] Client WordPress conforme au plugin, authentification et espace étudiant.
+- [ ] Calendrier, lecteur, évaluations, certificats, notifications et profil.
+- [ ] Vérifications mobiles et tests du client API.
+- [x] Remplacer l’adresse du plugin et de l’espace formateur par oredytech.com.
+- [ ] Connexion réelle et tests d’intégration authentifiés : oredytech.com ; attend un compte de test.
+- [ ] Afficher l’adresse officielle formation@oredytech.com sur la page Contact.
