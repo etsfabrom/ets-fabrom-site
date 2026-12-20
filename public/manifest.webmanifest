@@ -1,0 +1,9 @@
+{
+  "name": "ETS FABROM",
+  "short_name": "FABROM",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#171717",
+  "theme_color": "#D71920",
+  "icons": []
+}
